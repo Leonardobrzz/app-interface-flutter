@@ -16,6 +16,13 @@ class _HomeScreenState extends State<HomeScreen> {
       'email': 'leonardoalves@alu.ufc',
       'grupo': 'Moderadores'
     },
+      {
+      'nome': 'elisa maria',
+      'email': 'elisamaria@alu.ufc',
+      'grupo': 'Moderadores'
+    },
+
+    
   ];
 
   List<Map<String, String>> registrosFiltrados = [];
