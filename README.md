@@ -1,6 +1,6 @@
 # App Interface
 
-Interface Flutter baseada no esboço fornecido.
+Interface Flutter 
 
 ## Screenshots
 
