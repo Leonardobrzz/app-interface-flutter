@@ -2,6 +2,12 @@
 
 Interface Flutter 
 
+## 🎥 Demonstração do Projeto
+
+### [▶️ **CLIQUE AQUI PARA VER O VÍDEO DO PROJETO**](https://flutterprojectinterface.netlify.app/)
+
+---
+
 ## Screenshots
 
 <p align="center">
